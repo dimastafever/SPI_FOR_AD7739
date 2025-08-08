@@ -1,0 +1,9 @@
+0.7
+2020.2
+Feb  9 2024
+00:36:40
+C:/Vivado_Projects/ADC/ADC/empty.gen/sources_1/ip/ila_0/sim/ila_0.v,1754563760,verilog,,,,ila_0,,uvm,,,,,,
+C:/Vivado_Projects/ADC/ADC/empty.sim/sim_1/behav/xsim/glbl.v,1697210495,verilog,,,,glbl,,uvm,,,,,,
+C:/Vivado_Projects/ADC/ADC/empty.srcs/sim_1/new/SPI_tb.sv,1754483344,systemVerilog,,,,SPI_tb,,uvm,,,,,,
+C:/Vivado_Projects/ADC/ADC/empty.srcs/sources_1/new/SPI.sv,1754570951,systemVerilog,,C:/Vivado_Projects/ADC/ADC/empty.srcs/sources_1/new/median_filter.sv,,SPI,,uvm,,,,,,
+C:/Vivado_Projects/ADC/ADC/empty.srcs/sources_1/new/median_filter.sv,1752063627,systemVerilog,,C:/Vivado_Projects/ADC/ADC/empty.srcs/sim_1/new/SPI_tb.sv,,median_filter,,uvm,,,,,,

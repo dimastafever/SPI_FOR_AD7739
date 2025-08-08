@@ -1,0 +1,12 @@
+srcscan starts
+=============== Using precompiled files for SV std libs ===========
+INFO: The Verilog library search path for library "std" is now "C:/Xilinx/Vivado/2023.2/data/precomp_hsv/sv/std" (VERI-1509)
+INFO: The Verilog library search path for library "uvm" is now "C:/Xilinx/Vivado/2023.2/data/precomp_hsv/sv/uvm" (VERI-1509)
+INFO: analyzing module SPI (VERI-9002)
+INFO: analyzing module SPI_tb (VERI-9002)
+INFO: analyzing module clk_div (VERI-9002)
+Listing tops:
+VeriTop library:xil_defaultlib mod:SPI_tb
+END of tops
+C:/Vivado_Projects/ADC/empty.srcs/sim_1/new/SPI_tb.sv(1): INFO: compiling module 'SPI_tb_default' (VERI-1018)
+srcscan exits with return value 0

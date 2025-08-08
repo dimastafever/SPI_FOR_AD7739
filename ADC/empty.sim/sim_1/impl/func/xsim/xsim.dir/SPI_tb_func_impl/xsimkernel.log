@@ -1,0 +1,7 @@
+Running: xsim.dir/SPI_tb_func_impl/xsimk.exe -simmode gui -wdb SPI_tb_func_impl.wdb -simrunnum 0 -socket 65099
+Design successfully loaded
+Design Loading Memory Usage: 17520 KB (Peak: 17520 KB)
+Design Loading CPU Usage: 31 ms
+Simulation completed
+Simulation Memory Usage: 21940 KB (Peak: 21940 KB)
+Simulation CPU Usage: 1500 ms

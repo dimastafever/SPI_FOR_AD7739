@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="ִלטענטי" Host="DESKTOP-JUTT43E" Pid="1748" HostCore="8" HostMemory="08392003584">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="ִלטענטי" Host="DESKTOP-JUTT43E" Pid="4208" HostCore="8" HostMemory="08392003584">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="ִלטענטי" Host="DESKTOP-JUTT43E" Pid="11304" HostCore="8" HostMemory="08392003584">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="ִלטענטי" Host="DESKTOP-JUTT43E" Pid="12784" HostCore="8" HostMemory="08392003584">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="ִלטענטי" Host="DESKTOP-JUTT43E" Pid="2148" HostCore="8" HostMemory="08392003584">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="ִלטענטי" Host="DESKTOP-JUTT43E" Pid="9136" HostCore="8" HostMemory="08392003584">
+    </Process>
+</ProcessHandle>

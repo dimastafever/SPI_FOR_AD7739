@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="SPI_tb_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="SPI_tb" />
+            <top_module name="glbl" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.035000 us"></ZoomStartTime>
+      <ZoomEndTime time="79.935001 us"></ZoomEndTime>
+      <Cursor1Time time="24.435000 us"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="174"></NameColumnWidth>
+      <ValueColumnWidth column_width="58"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="26" />
+   <wvobject fp_name="/SPI_tb/dut/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SPI_tb/dut/reset_n" type="logic">
+      <obj_property name="ElementShortName">reset_n</obj_property>
+      <obj_property name="ObjectShortName">reset_n</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SPI_tb/dut/sclk" type="logic">
+      <obj_property name="ElementShortName">sclk</obj_property>
+      <obj_property name="ObjectShortName">sclk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SPI_tb/dut/cs_n" type="logic">
+      <obj_property name="ElementShortName">cs_n</obj_property>
+      <obj_property name="ObjectShortName">cs_n</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SPI_tb/dut/din" type="logic">
+      <obj_property name="ElementShortName">din</obj_property>
+      <obj_property name="ObjectShortName">din</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SPI_tb/dut/dout" type="logic">
+      <obj_property name="ElementShortName">dout</obj_property>
+      <obj_property name="ObjectShortName">dout</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SPI_tb/dut/ready" type="logic">
+      <obj_property name="ElementShortName">ready</obj_property>
+      <obj_property name="ObjectShortName">ready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SPI_tb/dut/shift_reg_w" type="array">
+      <obj_property name="ElementShortName">shift_reg_w[23:0]</obj_property>
+      <obj_property name="ObjectShortName">shift_reg_w[23:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SPI_tb/dut/current_state" type="array">
+      <obj_property name="ElementShortName">current_state[2:0]</obj_property>
+      <obj_property name="ObjectShortName">current_state[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SPI_tb/dut/next_state" type="array">
+      <obj_property name="ElementShortName">next_state[2:0]</obj_property>
+      <obj_property name="ObjectShortName">next_state[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SPI_tb/dut/clk_divider" type="array">
+      <obj_property name="ElementShortName">clk_divider[7:0]</obj_property>
+      <obj_property name="ObjectShortName">clk_divider[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SPI_tb/dut/data_valid" type="logic">
+      <obj_property name="ElementShortName">data_valid</obj_property>
+      <obj_property name="ObjectShortName">data_valid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SPI_tb/dut/shift_reg_r" type="array">
+      <obj_property name="ElementShortName">shift_reg_r[31:0]</obj_property>
+      <obj_property name="ObjectShortName">shift_reg_r[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SPI_tb/dut/bit_counter" type="array">
+      <obj_property name="ElementShortName">bit_counter[5:0]</obj_property>
+      <obj_property name="ObjectShortName">bit_counter[5:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SPI_tb/dut/conversion_start" type="logic">
+      <obj_property name="ElementShortName">conversion_start</obj_property>
+      <obj_property name="ObjectShortName">conversion_start</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SPI_tb/dut/sclk_counter" type="array">
+      <obj_property name="ElementShortName">sclk_counter[3:0]</obj_property>
+      <obj_property name="ObjectShortName">sclk_counter[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SPI_tb/dut/rw_flag" type="logic">
+      <obj_property name="ElementShortName">rw_flag</obj_property>
+      <obj_property name="ObjectShortName">rw_flag</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SPI_tb/dut/tx_counter" type="array">
+      <obj_property name="ElementShortName">tx_counter[2:0]</obj_property>
+      <obj_property name="ObjectShortName">tx_counter[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SPI_tb/dut/delay_counter" type="array">
+      <obj_property name="ElementShortName">delay_counter[5:0]</obj_property>
+      <obj_property name="ObjectShortName">delay_counter[5:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SPI_tb/dut/data_ready" type="logic">
+      <obj_property name="ElementShortName">data_ready</obj_property>
+      <obj_property name="ObjectShortName">data_ready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SPI_tb/dut/fclk" type="logic">
+      <obj_property name="ElementShortName">fclk</obj_property>
+      <obj_property name="ObjectShortName">fclk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SPI_tb/dut/m_ready" type="logic">
+      <obj_property name="ElementShortName">m_ready</obj_property>
+      <obj_property name="ObjectShortName">m_ready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SPI_tb/dut/data_out" type="array">
+      <obj_property name="ElementShortName">data_out[31:0]</obj_property>
+      <obj_property name="ObjectShortName">data_out[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SPI_tb/dut/data_from_filt" type="array">
+      <obj_property name="ElementShortName">data_from_filt[23:0]</obj_property>
+      <obj_property name="ObjectShortName">data_from_filt[23:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SPI_tb/dut/data" type="array">
+      <obj_property name="ElementShortName">data[31:0]</obj_property>
+      <obj_property name="ObjectShortName">data[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SPI_tb/dut/state" type="array">
+      <obj_property name="ElementShortName">state[7:0]</obj_property>
+      <obj_property name="ObjectShortName">state[7:0]</obj_property>
+   </wvobject>
+</wave_config>
